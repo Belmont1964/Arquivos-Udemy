@@ -12,7 +12,7 @@ public class App {
 		Scanner sc = new Scanner (System.in);
 		
 		System.out.println ("Digite o caminho do arquivo; ");
-		String caminho = sc.nextLine();
+		String caminho = sc.nextLine(); // caminho completo incluindo o nome do arquivo
 		String pastaIn = new File (caminho).getParent();
 		String pastaOut = pastaIn + "\\out";
 		new File (pastaOut).mkdir();
@@ -34,6 +34,7 @@ public class App {
 				bw.newLine();
 			}				
 		}
+	
 		catch (IOException e) {
 			System.out.println(e.getMessage());
 		}
